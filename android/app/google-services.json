@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "521734751782",
+    "project_id": "issuedesk-70ac6",
+    "storage_bucket": "issuedesk-70ac6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:521734751782:android:bb892741440cf1154c48e7",
+        "android_client_info": {
+          "package_name": "com.example.issue_desk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTQIbihhJ--jBRIDKH3xBa0HTbG7dnM7U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
