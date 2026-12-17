@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../features/auth/view/login_screen.dart';
 
 class AppRoutes {
   AppRoutes._();
@@ -12,7 +13,7 @@ class AppRoutes {
   static Route<dynamic> onGenerateRoute(RouteSettings settings) {
     // Placeholders: each is swapped for the real screen as we build it.
     final Widget page = switch (settings.name) {
-      login => const _Placeholder('Login'),
+      login => const LoginScreen(),
       userDetails => const _Placeholder('User Details'),
       bugDescription => const _Placeholder('Bug Description'),
       mediaCollection => const _Placeholder('Media Collection'),
